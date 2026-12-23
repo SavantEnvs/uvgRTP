@@ -1,0 +1,9 @@
+project: savantenvs/uvgRTP
+target: fuzz_zrtp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_zrtp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_zrtp
+    libfuzzer: true
+    timeout: 5
